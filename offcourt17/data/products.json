@@ -1,0 +1,275 @@
+{
+  "products": [
+    {
+      "id": "p6000",
+      "name": "P-6000",
+      "brand": "Nike",
+      "brandSlug": "nike",
+      "price": 120,
+      "thumb": "silver",
+      "categories": [
+        "lifestyle",
+        "running"
+      ],
+      "gender": [
+        "men",
+        "women"
+      ],
+      "pill": "Just landed",
+      "color": "Metallic silver / Volt",
+      "dots": [
+        "#9a9a9a",
+        "#d9d3c2",
+        "#1d1d1d"
+      ],
+      "featured": true
+    },
+    {
+      "id": "2002r",
+      "name": "2002R",
+      "brand": "New Balance",
+      "brandSlug": "new-balance",
+      "price": 150,
+      "thumb": "linen",
+      "categories": [
+        "lifestyle"
+      ],
+      "gender": [
+        "men",
+        "women"
+      ],
+      "pill": "Just landed",
+      "color": "Linen / Concrete",
+      "dots": [
+        "#d9cdb4",
+        "#8d8a85",
+        "#1d1d1d"
+      ],
+      "featured": true
+    },
+    {
+      "id": "samba-og",
+      "name": "Samba OG",
+      "brand": "Adidas Originals",
+      "brandSlug": "adidas",
+      "price": 100,
+      "thumb": "black",
+      "categories": [
+        "lifestyle",
+        "classics"
+      ],
+      "gender": [
+        "men",
+        "women"
+      ],
+      "pill": "Cult classic",
+      "color": "Core black / Cloud white",
+      "dots": [
+        "#1d1d1d",
+        "#f1efe8"
+      ],
+      "featured": true
+    },
+    {
+      "id": "kayano-14",
+      "name": "GEL-KAYANO 14",
+      "brand": "Asics",
+      "brandSlug": "asics",
+      "price": 150,
+      "thumb": "white",
+      "categories": [
+        "running"
+      ],
+      "gender": [
+        "men",
+        "women"
+      ],
+      "pill": "Just landed",
+      "color": "White / Tuna blue",
+      "dots": [
+        "#3f4fa8",
+        "#cfd2d8",
+        "#1d1d1d"
+      ],
+      "featured": true
+    },
+    {
+      "id": "xt-6",
+      "name": "XT-6",
+      "brand": "Salomon",
+      "brandSlug": "salomon",
+      "price": 200,
+      "thumb": "graphite",
+      "categories": [
+        "running",
+        "lifestyle"
+      ],
+      "gender": [
+        "men",
+        "women"
+      ],
+      "pill": "Trail ready",
+      "color": "Black / Phantom",
+      "dots": [
+        "#1d1d1d",
+        "#7d7e84"
+      ],
+      "featured": false
+    },
+    {
+      "id": "air-max-90",
+      "name": "Air Max 90",
+      "brand": "Nike",
+      "brandSlug": "nike",
+      "price": 140,
+      "thumb": "sail",
+      "categories": [
+        "classics",
+        "lifestyle"
+      ],
+      "gender": [
+        "men"
+      ],
+      "pill": "Cult classic",
+      "color": "Sail / Infrared",
+      "dots": [
+        "#f1efe8",
+        "#d0361b"
+      ],
+      "featured": false
+    },
+    {
+      "id": "nb-550",
+      "name": "550",
+      "brand": "New Balance",
+      "brandSlug": "new-balance",
+      "price": 130,
+      "thumb": "green",
+      "categories": [
+        "classics",
+        "lifestyle"
+      ],
+      "gender": [
+        "women"
+      ],
+      "pill": "Cult classic",
+      "color": "White / Green",
+      "dots": [
+        "#f1efe8",
+        "#2f6b4f"
+      ],
+      "featured": false
+    },
+    {
+      "id": "gazelle",
+      "name": "Gazelle",
+      "brand": "Adidas Originals",
+      "brandSlug": "adidas",
+      "price": 110,
+      "thumb": "red",
+      "categories": [
+        "classics",
+        "lifestyle"
+      ],
+      "gender": [
+        "women"
+      ],
+      "pill": "Just landed",
+      "color": "Bold red / Cloud white",
+      "dots": [
+        "#b3261e",
+        "#f1efe8"
+      ],
+      "featured": false
+    },
+    {
+      "id": "gel-1130",
+      "name": "GEL-1130",
+      "brand": "Asics",
+      "brandSlug": "asics",
+      "price": 110,
+      "thumb": "cream",
+      "categories": [
+        "running",
+        "lifestyle"
+      ],
+      "gender": [
+        "women"
+      ],
+      "pill": "Just landed",
+      "color": "Cream / Metallic silver",
+      "dots": [
+        "#efe5cf",
+        "#cfd2d8"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vomero-18",
+      "name": "Vomero 18",
+      "brand": "Nike",
+      "brandSlug": "nike",
+      "price": 160,
+      "thumb": "ice",
+      "categories": [
+        "running"
+      ],
+      "gender": [
+        "men",
+        "women"
+      ],
+      "pill": "Just landed",
+      "color": "Ice / Deep blue",
+      "dots": [
+        "#9fb4cc",
+        "#3b5f8c"
+      ],
+      "featured": false
+    },
+    {
+      "id": "acs-pro",
+      "name": "ACS Pro",
+      "brand": "Salomon",
+      "brandSlug": "salomon",
+      "price": 180,
+      "thumb": "sand",
+      "categories": [
+        "lifestyle",
+        "running"
+      ],
+      "gender": [
+        "women"
+      ],
+      "pill": "Just landed",
+      "color": "Sand / Khaki",
+      "dots": [
+        "#cbb892",
+        "#8a7a58"
+      ],
+      "featured": false
+    },
+    {
+      "id": "990v6",
+      "name": "990v6",
+      "brand": "New Balance",
+      "brandSlug": "new-balance",
+      "price": 200,
+      "thumb": "graphite",
+      "categories": [
+        "classics",
+        "lifestyle"
+      ],
+      "gender": [
+        "men",
+        "women"
+      ],
+      "pill": "Cult classic",
+      "color": "Grey / Silver",
+      "dots": [
+        "#9a9a9a",
+        "#cfd2d8"
+      ],
+      "featured": false
+    }
+  ]
+}

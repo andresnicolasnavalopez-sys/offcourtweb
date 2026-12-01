@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New arrivals — Offcourt®</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+<div class="topbar">Good pairs. Zero shipping fees over $150.</div>
+
+<header class="header">
+  <a class="header__logo" href="index.html">OFFCOURT®</a>
+  <nav class="header__menu" id="menu" aria-label="Main">
+    <a class="header__link" href="new-arrivals.html" aria-current="page">New arrivals</a>
+    <a class="header__link" href="new-arrivals.html?g=men">Men</a>
+    <a class="header__link" href="new-arrivals.html?g=women">Women</a>
+    <a class="header__link" href="index.html#brands">Brands</a>
+    <a class="header__link" href="index.html#about">About</a>
+  </nav>
+  <div class="header__actions">
+    <button class="header__btn" id="search-toggle" aria-label="Search">⌕</button>
+    <a class="header__btn" href="cart.html" aria-label="Cart">▢ <span class="header__count" id="cart-count">0</span></a>
+    <button class="header__btn header__btn--burger" id="burger" aria-label="Menu">☰</button>
+  </div>
+  <form class="search" id="search" role="search" hidden>
+    <input class="search__input" id="search-input" type="search" placeholder="Search sneakers or brands" aria-label="Search sneakers or brands">
+    <button class="search__submit" aria-label="Search">→</button>
+  </form>
+</header>
+
+<main>
+  <section class="page-hero">
+    <p class="page-hero__kicker">01 / The latest &amp; the greatest</p>
+    <h1 class="page-hero__title">Fresh out<br>the box.</h1>
+    <p class="page-hero__lead">Every new pair in the rotation. Filter by category or fit, then sort by what matters to you.</p>
+  </section>
+  <section class="products products--page">
+    <div class="toolbar">
+      <div class="toolbar__group" role="group" aria-label="Category">
+        <button class="chip chip--active" data-filter="all">All sneakers</button>
+        <button class="chip" data-filter="lifestyle">Lifestyle</button>
+        <button class="chip" data-filter="running">Running</button>
+        <button class="chip" data-filter="classics">Classics</button>
+      </div>
+      <div class="toolbar__group">
+        <span class="toolbar__label">For</span>
+        <button class="chip chip--active" data-gender="all">Everyone</button>
+        <button class="chip" data-gender="men">Men</button>
+        <button class="chip" data-gender="women">Women</button>
+        <label class="toolbar__label" for="sort">Sort</label>
+        <select class="sort" id="sort">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </div>
+    </div>
+    <p class="note" id="note"><span id="note-text"></span><a href="new-arrivals.html" id="note-clear">Clear</a></p>
+    <p class="results" id="count" role="status"></p>
+    <div class="products__grid">
+    </div>
+    <div class="empty" id="empty">
+      <p>No pairs match those filters. Yet.</p>
+      <button class="btn btn--dark" id="reset">Reset filters</button>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer__cols">
+    <div class="footer__col footer__col--about">
+      <h5 class="footer__heading">Good pairs. Great energy.</h5>
+      <p class="footer__text">An independent home for sneaker culture. Based everywhere you go.</p>
+      <a class="footer__link footer__link--accent" href="https://www.instagram.com/" target="_blank" rel="noopener">@offcourt.store ↗</a>
+    </div>
+    <div class="footer__col">
+      <small class="footer__label">The rotation</small>
+      <a class="footer__link" href="new-arrivals.html">New arrivals</a>
+      <a class="footer__link" href="new-arrivals.html?g=men">Men’s sneakers</a>
+      <a class="footer__link" href="new-arrivals.html?g=women">Women’s sneakers</a>
+      <a class="footer__link" href="index.html#brands">All brands</a>
+    </div>
+    <div class="footer__col">
+      <small class="footer__label">Off the court</small>
+      <a class="footer__link" href="index.html#about">Our story</a>
+      <a class="footer__link" href="cart.html">Your cart</a>
+      <a class="footer__link" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
+    </div>
+  </div>
+  <div class="footer__mega">OFFCOURT®</div>
+  <div class="footer__legal">© 2026 Offcourt. All rights reserved.</div>
+</footer>
+<script src="js/app.js"></script>
+<script src="js/api.js"></script>
+<script>
+Products.render(document.querySelector('.products__grid')).then(() => {
+  const s = document.createElement('script');
+  s.src = 'js/catalog.js';
+  document.body.appendChild(s);
+});
+</script>
+</body>
+</html>
