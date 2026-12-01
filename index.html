@@ -4,10 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Offcourt® — Good pairs. Zero shipping fees over $150.</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles/main.css">
-<link rel="stylesheet" href="styles/index.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/home.css">
 </head>
 <body>
 <div class="topbar">Good pairs. Zero shipping fees over $150.</div>
@@ -15,18 +14,16 @@
 <header class="header">
   <a class="header__logo" href="index.html">OFFCOURT®</a>
   <nav class="header__menu" id="menu" aria-label="Main">
-    <a class="header__link" href="pages/new-arrivals.html">New arrivals</a>
-    <a class="header__link" href="pages/new-arrivals.html?g=men">Men</a>
-    <a class="header__link" href="pages/new-arrivals.html?g=women">Women</a>
-    <a class="header__link" href="pages/brands.html">Brands</a>
-    <a class="header__link" href="pages/edit.html">The edit</a>
-    <a class="header__link" href="pages/about.html">About</a>
+    <a class="header__link" href="new-arrivals.html">New arrivals</a>
+    <a class="header__link" href="new-arrivals.html?g=men">Men</a>
+    <a class="header__link" href="new-arrivals.html?g=women">Women</a>
+    <a class="header__link" href="index.html#brands">Brands</a>
+    <a class="header__link" href="index.html#about">About</a>
   </nav>
   <div class="header__actions">
-    <button class="header__btn" id="search-toggle" aria-label="Search" aria-expanded="false">⌕</button>
-    <a class="header__btn" href="pages/contact.html" aria-label="Help and contact">☺</a>
-    <a class="header__btn" href="pages/cart.html" aria-label="Cart">▢ <span class="header__count" id="cart-count">0</span></a>
-    <button class="header__btn header__btn--burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+    <button class="header__btn" id="search-toggle" aria-label="Search">⌕</button>
+    <a class="header__btn" href="cart.html" aria-label="Cart">▢ <span class="header__count" id="cart-count">0</span></a>
+    <button class="header__btn header__btn--burger" id="burger" aria-label="Menu">☰</button>
   </div>
   <form class="search" id="search" role="search" hidden>
     <input class="search__input" id="search-input" type="search" placeholder="Search sneakers or brands" aria-label="Search sneakers or brands">
@@ -40,7 +37,7 @@
       <p class="hero__kicker">For the streets. Not the shelf.</p>
       <h1 class="hero__title">FOR THE<br>NEXT<br>MOVE.</h1>
       <p class="hero__lead">Fresh perspectives. Future classics. Discover the sneakers that move your world forward.</p>
-      <a class="btn btn--dark" href="pages/new-arrivals.html">Find your next pair</a>
+      <a class="btn btn--dark" href="new-arrivals.html">Find your next pair</a>
       <p class="hero__kicker hero__kicker--small">The new rotation / Vol. 06 — 2026</p>
     </div>
     <figure class="hero__media">
@@ -57,26 +54,20 @@
 
   <section class="brands" id="brands">
     <small class="brands__label">The names in your rotation</small>
-    <a class="brands__item" href="pages/new-arrivals.html?brand=nike">NIKE</a>
-    <a class="brands__item brands__item--nb" href="pages/new-arrivals.html?brand=new-balance">new balance</a>
-    <a class="brands__item brands__item--adidas" href="pages/new-arrivals.html?brand=adidas">adidas</a>
-    <a class="brands__item brands__item--asics" href="pages/new-arrivals.html?brand=asics">asics</a>
-    <a class="brands__item" href="pages/new-arrivals.html?brand=salomon">SALOMON</a>
+    <a class="brands__item" href="new-arrivals.html?brand=nike">NIKE</a>
+    <a class="brands__item" href="new-arrivals.html?brand=new-balance">new balance</a>
+    <a class="brands__item" href="new-arrivals.html?brand=adidas">adidas</a>
+    <a class="brands__item" href="new-arrivals.html?brand=asics">asics</a>
+    <a class="brands__item" href="new-arrivals.html?brand=salomon">SALOMON</a>
   </section>
 
-  <section class="products" id="new">
+  <section class="products">
     <div class="section-head">
       <div>
         <small class="section-head__label">01 / The latest &amp; the greatest</small>
         <h2 class="section-head__title">Fresh out the box.</h2>
       </div>
-      <a class="section-head__link" href="pages/new-arrivals.html">Shop all new arrivals ↗</a>
-    </div>
-    <div class="products__filters" role="tablist">
-      <button class="chip chip--active" data-filter="all">All sneakers</button>
-      <button class="chip" data-filter="lifestyle">Lifestyle</button>
-      <button class="chip" data-filter="running">Running</button>
-      <button class="chip" data-filter="classics">Classics</button>
+      <a class="section-head__link" href="new-arrivals.html">Shop all new arrivals ↗</a>
     </div>
     <div class="products__grid">
 <article class="card" data-id="p6000" data-name="P-6000" data-brand="Nike" data-brand-slug="nike" data-price="120" data-thumb="silver" data-cat="lifestyle running" data-gender="men women">
@@ -146,7 +137,7 @@
     </div>
   </section>
 
-  <section class="perspective" id="edit">
+  <section class="perspective">
     <div class="section-head section-head--light">
       <div>
         <small class="section-head__label">02 / Pick your perspective</small>
@@ -155,13 +146,13 @@
       <p class="section-head__text">From the everyday uniform to the extra mile. Find the pair that feels like you.</p>
     </div>
     <div class="perspective__tiles">
-      <a class="tile tile--everyday" href="pages/edit.html#everyday">
+      <a class="tile tile--everyday" href="new-arrivals.html?cat=lifestyle">
         <small class="tile__label">The on repeat edit</small>
         <h3 class="tile__title">Everyday icons.</h3>
         <span class="tile__cta">Shop lifestyle</span>
         <b class="tile__arrow">↗</b>
       </a>
-      <a class="tile tile--run" href="pages/edit.html#running">
+      <a class="tile tile--run" href="new-arrivals.html?cat=running">
         <small class="tile__label">Pace is personal</small>
         <h3 class="tile__title">Run your own way.</h3>
         <span class="tile__cta">Shop running</span>
@@ -170,14 +161,14 @@
     </div>
   </section>
 
-  <section class="about">
+  <section class="about" id="about">
     <figure class="about__photo"><figcaption class="about__caption">Offcourt people / New York, NY</figcaption></figure>
     <div class="about__body">
       <small class="about__label">03 / This is Offcourt</small>
       <h2 class="about__title">MORE THAN<br>A PAIR.</h2>
       <h4 class="about__subtitle">A little self-expression. A lot of sole.</h4>
       <p class="about__text">We’re here for the ones who take their own route. The daily wearers, the late night creatives, the next generation collectors. Independently curated sneakers. Always authentic. Never ordinary.</p>
-      <a class="btn btn--outline" href="pages/about.html">Meet Offcourt ↗</a>
+      <a class="btn btn--outline" href="new-arrivals.html">Shop the rotation ↗</a>
       <small class="about__note">Curated with intent. Worn without rules.</small>
     </div>
   </section>
@@ -231,20 +222,21 @@
     </div>
     <div class="footer__col">
       <small class="footer__label">The rotation</small>
-      <a class="footer__link" href="pages/new-arrivals.html">New arrivals</a><a class="footer__link" href="pages/new-arrivals.html?g=men">Men’s sneakers</a><a class="footer__link" href="pages/new-arrivals.html?g=women">Women’s sneakers</a><a class="footer__link" href="pages/brands.html">All brands</a>
-    </div>
-    <div class="footer__col">
-      <small class="footer__label">Need a hand?</small>
-      <a class="footer__link" href="pages/contact.html#contact-form">Contact us</a><a class="footer__link" href="pages/contact.html#faq">Shipping &amp; returns</a><a class="footer__link" href="pages/contact.html#size">Size guide</a><a class="footer__link" href="pages/contact.html#faq">FAQs</a>
+      <a class="footer__link" href="new-arrivals.html">New arrivals</a>
+      <a class="footer__link" href="new-arrivals.html?g=men">Men’s sneakers</a>
+      <a class="footer__link" href="new-arrivals.html?g=women">Women’s sneakers</a>
+      <a class="footer__link" href="index.html#brands">All brands</a>
     </div>
     <div class="footer__col">
       <small class="footer__label">Off the court</small>
-      <a class="footer__link" href="pages/about.html">Our story</a><a class="footer__link" href="pages/edit.html">The edit</a><a class="footer__link" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><a class="footer__link" href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok ↗</a>
+      <a class="footer__link" href="index.html#about">Our story</a>
+      <a class="footer__link" href="cart.html">Your cart</a>
+      <a class="footer__link" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
     </div>
   </div>
   <div class="footer__mega">OFFCOURT®</div>
-  <div class="footer__legal"><span>© 2026 Offcourt. All rights reserved.</span><span>Privacy policy / Terms of service</span><span>US / USD $ ↓</span></div>
+  <div class="footer__legal">© 2026 Offcourt. All rights reserved.</div>
 </footer>
-<script src="js/index.js"></script>
+<script src="js/app.js"></script>
 </body>
 </html>

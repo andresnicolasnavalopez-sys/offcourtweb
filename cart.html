@@ -4,29 +4,26 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cart — Offcourt®</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles/main.css">
-<link rel="stylesheet" href="../styles/cart.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/shop.css">
 </head>
 <body>
 <div class="topbar">Good pairs. Zero shipping fees over $150.</div>
 
 <header class="header">
-  <a class="header__logo" href="../index.html">OFFCOURT®</a>
+  <a class="header__logo" href="index.html">OFFCOURT®</a>
   <nav class="header__menu" id="menu" aria-label="Main">
     <a class="header__link" href="new-arrivals.html">New arrivals</a>
     <a class="header__link" href="new-arrivals.html?g=men">Men</a>
     <a class="header__link" href="new-arrivals.html?g=women">Women</a>
-    <a class="header__link" href="brands.html">Brands</a>
-    <a class="header__link" href="edit.html">The edit</a>
-    <a class="header__link" href="about.html">About</a>
+    <a class="header__link" href="index.html#brands">Brands</a>
+    <a class="header__link" href="index.html#about">About</a>
   </nav>
   <div class="header__actions">
-    <button class="header__btn" id="search-toggle" aria-label="Search" aria-expanded="false">⌕</button>
-    <a class="header__btn" href="contact.html" aria-label="Help and contact">☺</a>
+    <button class="header__btn" id="search-toggle" aria-label="Search">⌕</button>
     <a class="header__btn" href="cart.html" aria-label="Cart">▢ <span class="header__count" id="cart-count">0</span></a>
-    <button class="header__btn header__btn--burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+    <button class="header__btn header__btn--burger" id="burger" aria-label="Menu">☰</button>
   </div>
   <form class="search" id="search" role="search" hidden>
     <input class="search__input" id="search-input" type="search" placeholder="Search sneakers or brands" aria-label="Search sneakers or brands">
@@ -71,20 +68,22 @@
     </div>
     <div class="footer__col">
       <small class="footer__label">The rotation</small>
-      <a class="footer__link" href="new-arrivals.html">New arrivals</a><a class="footer__link" href="new-arrivals.html?g=men">Men’s sneakers</a><a class="footer__link" href="new-arrivals.html?g=women">Women’s sneakers</a><a class="footer__link" href="brands.html">All brands</a>
-    </div>
-    <div class="footer__col">
-      <small class="footer__label">Need a hand?</small>
-      <a class="footer__link" href="contact.html#contact-form">Contact us</a><a class="footer__link" href="contact.html#faq">Shipping &amp; returns</a><a class="footer__link" href="contact.html#size">Size guide</a><a class="footer__link" href="contact.html#faq">FAQs</a>
+      <a class="footer__link" href="new-arrivals.html">New arrivals</a>
+      <a class="footer__link" href="new-arrivals.html?g=men">Men’s sneakers</a>
+      <a class="footer__link" href="new-arrivals.html?g=women">Women’s sneakers</a>
+      <a class="footer__link" href="index.html#brands">All brands</a>
     </div>
     <div class="footer__col">
       <small class="footer__label">Off the court</small>
-      <a class="footer__link" href="about.html">Our story</a><a class="footer__link" href="edit.html">The edit</a><a class="footer__link" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><a class="footer__link" href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok ↗</a>
+      <a class="footer__link" href="index.html#about">Our story</a>
+      <a class="footer__link" href="cart.html">Your cart</a>
+      <a class="footer__link" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
     </div>
   </div>
   <div class="footer__mega">OFFCOURT®</div>
-  <div class="footer__legal"><span>© 2026 Offcourt. All rights reserved.</span><span>Privacy policy / Terms of service</span><span>US / USD $ ↓</span></div>
+  <div class="footer__legal">© 2026 Offcourt. All rights reserved.</div>
 </footer>
-<script src="../js/cart.js"></script>
+<script src="js/app.js"></script>
+<script src="js/cart.js"></script>
 </body>
 </html>
